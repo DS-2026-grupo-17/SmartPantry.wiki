@@ -1,0 +1,1 @@
+(aquí van las operaciones principales, diagrama conceptual de clases, Aggregates e invariantes)
