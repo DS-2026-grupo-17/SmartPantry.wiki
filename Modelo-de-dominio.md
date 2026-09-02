@@ -41,6 +41,8 @@ Pantry Aggregate (despensa — RF-10/11/13/14)
 
 <img width="1354" height="376" alt="image" src="https://github.com/user-attachments/assets/5fd9e5d6-d6a7-4b3f-9a91-87b3e1029fac" />
 
+https://mermaid.ai/app/projects/65a9a667-051a-4667-b2c1-55dc8fdc4d19/diagrams/e77cf7d0-872a-469d-a1d0-a5392ab17482/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiZTc3Y2Y3ZDAtODcyYS00NjlkLWExZDAtYTUzOTJhYjE3NDgyIiwiYWNjZXNzIjoiRWRpdCIsImlhdCI6MTc4ODM4OTA4OX0.u--pRDBAiFbSAqO7JAzBOIPde_3sqSAbrT638XREn0E?entryPoint=share-modal
+
 Invariantes
 1. Una Quantity no puede tener un amount negativo.
 2. Un Product se identifica de forma única por su barcode; no se crean duplicados.
